@@ -11,7 +11,6 @@ const isCompleted: boolean = false;
 const displayTitle = taskTitle || "Untitled task";
 const displayDescription = taskDescription || "No description provided";
 
-
 let priorityLabel: string;
 
 switch (priority) {
@@ -28,9 +27,7 @@ switch (priority) {
     priorityLabel = "Unknown";
 }
 
-
 const statusLabel = isCompleted ? "Completed" : "Not completed";
-
 
 let remainingMinutes = estimatedMinutes - spentMinutes;
 let exceededMinutes = 0;
@@ -64,7 +61,6 @@ Time used: ${timeUsedPercent}%
 
 ================================`);
 
-// 9. Skapa varningsmeddelanden
 if (priority === 3 && !isCompleted) {
   console.log("Warning: This task has high priority!");
 }
